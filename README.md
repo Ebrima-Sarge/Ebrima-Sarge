@@ -4,7 +4,7 @@ Hi 👋 My name is Ebrima Sarge
 Fullstack Developer | Frontend Student @ HyperIsland
 ----------------------------------------------------
 
-I'm Ebrima, a fullstack developer based in Stockholm, currently studying frontend development at HyperIsland. I love learning new things and grow my skills every day by exploring new technologies in tech.
+I'm Ebrima, a fullstack developer based in Stockholm, currently studying frontend development at HyperIsland. I love learning new things and grow my skills every day by exploring new technologies.
 
 * 🌍  I'm based in Stockholm, Sweden
 * ✉️  You can contact me at [ebrimasarge21@gmail.com](mailto:ebrimasarge21@gmail.com)
