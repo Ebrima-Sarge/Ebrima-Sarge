@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is Ebrima Sarge. I live in stockholm and studied at HyperIsland as a frontend developer.<br>I have a great skill in Javascript, node.js and react and UX and UI. I am very passionate about learning new things and developing my skills daily mostly in the tech field.
+I am Ebrima Sarge, a fullstack developer. I live in Stockholm and currently studying  at HyperIsland as a frontend developer.<br>. I am very passionate about learning new things and developing my skills daily mostly in the tech field exploring new technologies.
 
 
 ## 🌐 Socials:
